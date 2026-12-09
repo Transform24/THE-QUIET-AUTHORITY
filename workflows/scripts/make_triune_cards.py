@@ -35,7 +35,7 @@ entries = [
      "heb_max_w": W-200, "heb_start": 190, "heb_min": 70, "translit_size": 28, "meaning_size": 38},
     {"hebrew": "רוּחַ הָאֱמֶת", "translit": "RUACH HA-EMET", "meaning": "The Spirit of Truth", "ref": "John 14:17", "file": "07_ruach_haemet.png",
      "heb_max_w": W-200, "heb_start": 190, "heb_min": 70, "translit_size": 28, "meaning_size": 38},
-    {"hebrew": "רוּחַ חָכְמָה וּבִינָה", "translit": "RUACH CHOKMAH U-VINAH", "meaning": "The Spirit of Wisdom and Understanding", "ref": "Isaiah 11:2", "file": "08_ruach_chokmah.png",
+    {"hebrew": "רוּחַ חָכְמָה וּבִינָה", "translit": "RUACH CHOKMAH U-BINAH", "meaning": "The Spirit of Wisdom and Understanding", "ref": "Isaiah 11:2", "file": "08_ruach_chokmah.png",
      "heb_max_w": W-160, "heb_start": 150, "heb_min": 46, "translit_size": 20, "meaning_size": 30},
     {"hebrew": "רוּחַ מִשְׁפַּט בָּנִים", "translit": "RUACH MISHPAT BANIM", "meaning": "The Spirit of Adoption", "ref": "Romans 8:15", "file": "09_ruach_adoption.png",
      "heb_max_w": W-160, "heb_start": 160, "heb_min": 50, "translit_size": 22, "meaning_size": 36},
