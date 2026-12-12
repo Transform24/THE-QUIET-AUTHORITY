@@ -3,16 +3,93 @@
  "board": "The Secret Place",
  "time_et": "8:00 PM",
  "pins": [
-  {"n":1,"art":"01_yeshua_hamashiach.png","title":"Yeshua Ha-Mashiach: Jesus the Messiah","text":"His name means the LORD saves. His title means the Anointed One. Bring Him your plans today. Matthew 1:1","drive":"12vWrHY9fLylrrVj1rjFKM384XATb9Udc","stripe":"https://buy.stripe.com/28EaEXbNmfcB5YM2AicQU0R"},
-  {"n":2,"art":"02_immanuel.png","title":"Immanuel at Christmas: God With Us","text":"Matthew 1:23. His name is the Christmas story: God with us. Print it for your home or tuck it into a gift.","drive":"1Ac0p9nECC-jK8cBz-hqBrvdwHXhA8k23","stripe":"https://buy.stripe.com/5kQaEX8Ba7K9evi3EmcQU0S"},
-  {"n":3,"art":"03_seh_haelohim.png","title":"Seh Ha-Elohim: The Lamb of God","text":"The debt you could not pay was paid once, in full. You do not have to keep paying it with guilt. John 1:29","drive":"12-FhqZP_mQd-EDsBPA2zTuTnatcDv2mj","stripe":"https://buy.stripe.com/fZucN5bNm8Od0Esa2KcQU0T"},
-  {"n":4,"art":"04_hadavar.png","title":"Ha-Davar: The Word","text":"Before there was any noise, there was the Word. Let Him speak first today. John 1:1","drive":"1oBsKsIb4-H9vPompcyt4thF2S3PpfOOJ","stripe":"https://buy.stripe.com/bJefZh9Fed4t0Es1wecQU0U"},
-  {"n":5,"art":"05_kochav_nogah.png","title":"Kochav Nogah HaShachar: The Bright and Morning Star","text":"The morning star shows while it is still dark. Your night is not the end of the story. Revelation 22:16","drive":"1YDWzV-xMcD8CA0rGrfpc2yKLLL6-pzrp","stripe":"https://buy.stripe.com/5kQ4gz5oYaWl2MAej0cQU0V"},
-  {"n":6,"art":"10_rose_of_sharon.png","title":"Chavatzelet HaSharon: The Rose of Sharon","text":"Beauty rising from common ground. Christian tradition has long seen Jesus here. Song of Solomon 2:1","drive":"1fT0TW1eUw0YLUZu-D3PwZ9S7RFf3eFra","stripe":"https://buy.stripe.com/cNicN57x65C1dre8YGcQU0W"},
-  {"n":7,"art":"11_lily_of_the_valleys.png","title":"Shoshannat Ha-Amakim: The Lily of the Valleys","text":"A lily grows low. Christian tradition sees Jesus, who came down to meet us there. Song of Solomon 2:1","drive":"14GmSD3BCprgCpdplBkW5hHgExQLoJKj_","stripe":"https://buy.stripe.com/aFa5kD6t21lL4UIfn4cQU0X"},
-  {"n":8,"art":"06_ruach_hakodesh.png","title":"Ruach HaKodesh: The Holy Spirit","text":"Where your prayer life feels cold or routine, ask Him to breathe on it again. Genesis 1:2, Psalm 51:11","drive":"1yGziBt-lXaKM7B7vW1b0Lc34LP8-utAu","stripe":"TODO_create"},
-  {"n":9,"art":"07_ruach_haemet.png","title":"Ruach HaEmet: The Spirit of Truth","text":"So many voices. One that tells you the truth. Ask Him to expose the lie you have been carrying. John 14:17","drive":"14bBxm2GjlNOslWQz4M8mWPzFhNE6WWG6","stripe":"TODO_create"},
-  {"n":10,"art":"08_ruach_chokmah.png","title":"Ruach Chokmah u-Binah: Wisdom and Understanding","text":"You do not have to figure it out alone. Ask for His wisdom on the thing in front of you. Isaiah 11:2","drive":"1udMhM2cgmUgkIdmlRYWjPqiQ73NarNuo","stripe":"TODO_create"},
-  {"n":11,"art":"09_ruach_adoption.png","title":"Ruach Mishpat Banim: The Spirit of Adoption","text":"Not a guest. Not an orphan. A child with full standing in the Father's house. Romans 8:15","drive":"1V__UIhLKLRoRpw0Bvts-6voxZv-bYMiT","stripe":"TODO_create"}
+  {
+   "n": 1,
+   "art": "01_yeshua_hamashiach.png",
+   "title": "Yeshua Ha-Mashiach: Jesus the Messiah",
+   "text": "His name means the LORD saves. His title means the Anointed One. Bring Him your plans today. Matthew 1:1",
+   "drive": "12vWrHY9fLylrrVj1rjFKM384XATb9Udc",
+   "stripe": "https://buy.stripe.com/28EaEXbNmfcB5YM2AicQU0R"
+  },
+  {
+   "n": 2,
+   "art": "02_immanuel.png",
+   "title": "Immanuel at Christmas: God With Us",
+   "text": "Matthew 1:23. His name is the Christmas story: God with us. Print it for your home or tuck it into a gift.",
+   "drive": "1Ac0p9nECC-jK8cBz-hqBrvdwHXhA8k23",
+   "stripe": "https://buy.stripe.com/5kQaEX8Ba7K9evi3EmcQU0S"
+  },
+  {
+   "n": 3,
+   "art": "03_seh_haelohim.png",
+   "title": "Seh Ha-Elohim: The Lamb of God",
+   "text": "The debt you could not pay was paid once, in full. You do not have to keep paying it with guilt. John 1:29",
+   "drive": "12-FhqZP_mQd-EDsBPA2zTuTnatcDv2mj",
+   "stripe": "https://buy.stripe.com/fZucN5bNm8Od0Esa2KcQU0T"
+  },
+  {
+   "n": 4,
+   "art": "04_hadavar.png",
+   "title": "Ha-Davar: The Word",
+   "text": "Before there was any noise, there was the Word. Let Him speak first today. John 1:1",
+   "drive": "1oBsKsIb4-H9vPompcyt4thF2S3PpfOOJ",
+   "stripe": "https://buy.stripe.com/bJefZh9Fed4t0Es1wecQU0U"
+  },
+  {
+   "n": 5,
+   "art": "05_kochav_nogah.png",
+   "title": "Kochav Nogah HaShachar: The Bright and Morning Star",
+   "text": "The morning star shows while it is still dark. Your night is not the end of the story. Revelation 22:16",
+   "drive": "1YDWzV-xMcD8CA0rGrfpc2yKLLL6-pzrp",
+   "stripe": "https://buy.stripe.com/5kQ4gz5oYaWl2MAej0cQU0V"
+  },
+  {
+   "n": 6,
+   "art": "10_rose_of_sharon.png",
+   "title": "Chavatzelet HaSharon: The Rose of Sharon",
+   "text": "Beauty rising from common ground. Christian tradition has long seen Jesus here. Song of Solomon 2:1",
+   "drive": "1fT0TW1eUw0YLUZu-D3PwZ9S7RFf3eFra",
+   "stripe": "https://buy.stripe.com/cNicN57x65C1dre8YGcQU0W"
+  },
+  {
+   "n": 7,
+   "art": "11_lily_of_the_valleys.png",
+   "title": "Shoshannat Ha-Amakim: The Lily of the Valleys",
+   "text": "A lily grows low. Christian tradition sees Jesus, who came down to meet us there. Song of Solomon 2:1",
+   "drive": "14GmSD3BCprgCpdplBkW5hHgExQLoJKj_",
+   "stripe": "https://buy.stripe.com/aFa5kD6t21lL4UIfn4cQU0X"
+  },
+  {
+   "n": 8,
+   "art": "06_ruach_hakodesh.png",
+   "title": "Ruach HaKodesh: The Holy Spirit",
+   "text": "Where your prayer life feels cold or routine, ask Him to breathe on it again. Genesis 1:2, Psalm 51:11",
+   "drive": "1yGziBt-lXaKM7B7vW1b0Lc34LP8-utAu",
+   "stripe": "https://buy.stripe.com/dRm8wP8BaaWl0EscaScQU0Y"
+  },
+  {
+   "n": 9,
+   "art": "07_ruach_haemet.png",
+   "title": "Ruach HaEmet: The Spirit of Truth",
+   "text": "So many voices. One that tells you the truth. Ask Him to expose the lie you have been carrying. John 14:17",
+   "drive": "14bBxm2GjlNOslWQz4M8mWPzFhNE6WWG6",
+   "stripe": "https://buy.stripe.com/5kQ7sLg3C6G54UIdeWcQU0Z"
+  },
+  {
+   "n": 10,
+   "art": "08_ruach_chokmah.png",
+   "title": "Ruach Chokmah u-Binah: Wisdom and Understanding",
+   "text": "You do not have to figure it out alone. Ask for His wisdom on the thing in front of you. Isaiah 11:2",
+   "drive": "1udMhM2cgmUgkIdmlRYWjPqiQ73NarNuo",
+   "stripe": "https://buy.stripe.com/8x24gzeZy7K9af24IqcQU10"
+  },
+  {
+   "n": 11,
+   "art": "09_ruach_adoption.png",
+   "title": "Ruach Mishpat Banim: The Spirit of Adoption",
+   "text": "Not a guest. Not an orphan. A child with full standing in the Father's house. Romans 8:15",
+   "drive": "1V__UIhLKLRoRpw0Bvts-6voxZv-bYMiT",
+   "stripe": "https://buy.stripe.com/28EaEX2cMfcBevi6QycQU11"
+  }
  ]
 }
