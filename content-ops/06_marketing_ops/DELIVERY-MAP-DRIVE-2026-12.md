@@ -49,12 +49,45 @@ Local currency prices (static, set on each price): NGN, INR, BRL, ZAR, MXN. Sing
 - Older duplicates plink_1UhfuODvGX7Ghwdzrif8G53N (Go'el) and plink_1Uhi72DvGX7GhwdzApEomUIn (Ehyeh).
 - $9.99 link plink_1UkaDDDvGX7GhwdzljMUEdQp (sent buyers to a raw Drive download).
 
-## Pinterest schedule (Metricool brand 6554085)
-- 21 framed mockup pins, 3 a day at 9 AM, 1 PM, 5 PM ET, Dec 17 to 23. Image URL pattern: https://sanctuary-grace.com/content-ops/03_pinterest_pins/mockups/<slug>-bundle.png. Every pin links to the $67 bundle and carries a "Just this one? $7" line.
-- 12 older 8 PM pins (Dec 16 to 28) were turned into drafts because they reused art already live. They can be deleted in Metricool.
-- Unchanged: Dec 23 8 PM Romans 10:9-10 pin (links to how-to-pray.html), Dec 29 bucket hat, Dec 30 sweatshirt (Printful).
+## Pinterest schedule (Metricool brand 6554085, America/New_York)
+Updated Dec 15, 2026 at about 11 PM ET. The 21 framed mockup pins were moved one day earlier, so they now run Dec 16 to Dec 22. Three a day at 9 AM, 1 PM and 5 PM. Every pin links to the $67 bundle (https://buy.stripe.com/bJedR9eZyd4t2MAgr8cQU19) and carries a "Just this one? $7" line. Board 532480424632451609.
+
+| Date | 9 AM | 1 PM | 5 PM |
+|---|---|---|---|
+| Dec 16 | Adonai | Yeshua Ha-Mashiach | Ruach HaKodesh |
+| Dec 17 | Yahweh Shalom | Immanu El | Ruach Ha-Emet |
+| Dec 18 | Elohim | Seh Ha-Elohim | Yahweh Rapha |
+| Dec 19 | Ehyeh | Ha-Davar | Ruach Chokmah u-Binah |
+| Dec 20 | El Elyon | Kochav Nogah Hashachar | Ruach Mishpat Banim |
+| Dec 21 | Yahweh Sabaoth | Chavatzelet Hasharon | Go'el |
+| Dec 22 | Attiq Yomin | Shoshannat Ha-Amakim | El Gemulot |
+
+Image URL pattern for the framed pins: https://sanctuary-grace.com/content-ops/03_pinterest_pins/mockups/<slug>-bundle.png
+
+Metricool changes a post id on every update. The uuid stays the same. Use getScheduledPosts to read current ids.
+
+### Drafts (will not publish)
+12 older 8 PM pins were turned into drafts because they reused art already live. Metricool has no delete tool, so Grace can delete them in Metricool. Draft uuids: 8903007490707244862 (Shoshannat), -2981476125827708302 (Ruach HaKodesh), 7632618371072282506 (Ruach Ha-Emet), 8277738791957973610 (Ruach Chokmah), -6561726371407642331 (Ruach Mishpat Banim), 5912711799321874368 (Yeshua), 3025851283671302844 (Immanu El), 5271933024875398175 (Yahweh Rapha), 2672045814608184427 (El Elyon), 2682680843502767496 (Elohim), 5021040116788578203 (Yahweh Sabaoth), -6376673098974212364 (Attiq Yomin).
+
+### Unchanged scheduled pins
+- Dec 23 8 PM Romans 10:9-10 pin, links to how-to-pray.html.
+- Dec 29 8 PM bucket hat (Printful).
+- Dec 30 8 PM sweatshirt (Printful).
+
+### Audit of pins already published (checked Dec 15, 2026)
+- Dec 12 to Dec 15 pins (Go'el, Yahweh Shalom, Ehyeh, El Gemulot, Seh Ha-Elohim, Ha-Davar, Kochav Nogah, Chavatzelet HaSharon) link to the $7 single Stripe links. These deliver from Drive and are correct.
+- Dec 10 pin "Immanuel at Christmas: God With Us" (https://www.pinterest.es/pin/532480355969800815) links to the deactivated $9.99 link plink_1UkaDDDvGX7GhwdzljMUEdQp. It now shows "This offer has moved". FIX NEEDED by Grace on Pinterest: edit the pin destination link to https://buy.stripe.com/5kQaEX8Ba7K9evi3EmcQU0S (Immanu El $7) or the $67 bundle link.
+- Sep to Nov pins link to free pages (library.html, gate-zero.html). Working, no sales path.
+
+### Pinterest results before the Drive switch
+Top of the 10 most recent pins: Go'el 4,002 impressions, 45 saves, 185 pin clicks, 2 outbound. El Gemulot 2,324 / 22 / 120 / 4. Immanu El 2,064 / 34 / 90 / 0. Yahweh Rapha 1,068 / 14 / 51 / 1.
+
+## Verification (Dec 15, 2026)
+- All 21 single links were downloaded through the Drive uc?export=download URL with no sign-in. Each is a JPEG at 4800x6000 and matches its original print file byte for byte. Grace also opened Adonai.jpg on her own device: 4800x6000, 969 kB.
+- Grace's earlier $7 test purchase (Kochav Nogah) redirected to a Drive download and delivered.
+- The three $29 set folders and the $67 bundle folder are shared "anyone with link". Only the Spirit folder's seven files were opened and checked. Check the other two set folders and the bundle folder before heavy promotion.
 
 ## Notes
 - The sanctuary-grace.com /get/ delivery pages still exist but no Stripe link uses them.
-- Not verified: a real purchase flow through the Drive redirect. Run one $7 test with a promo code.
-- Not verified: where the already-live Pinterest pins link (needs a logged-in view).
+- Cloud environment network allowlist now includes drive.google.com, drive.usercontent.google.com, www.pinterest.com and api.pinterest.com.
+- Instagram reels and stories were not checked.
