@@ -27,7 +27,7 @@
     min-height: 100vh;
     padding: 0 20px;
   }
-  .wrap { max-width: 560px; margin: 0 auto; padding: 72px 0 56px; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 56px 0 56px; }
 
   header { text-align: center; }
   .badge {
@@ -55,7 +55,7 @@
     color: var(--gold);
     margin-top: 20px;
   }
-  .rule { width: 72px; height: 1px; background: var(--gold); margin: 40px auto; }
+  .rule { width: 72px; height: 1px; background: var(--gold); margin: 28px auto; }
 
   .welcome { text-align: center; font-size: 22px; color: var(--cream); }
   .welcome p + p { margin-top: 14px; font-style: italic; }
@@ -115,6 +115,20 @@
     min-height: 24px;
   }
 
+  .free { text-align: center; margin: 0 0 40px; border: 1px solid #C9A84C66; padding: 30px 24px; background: #C9A84C14; }
+  .free-label { font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold); }
+  .free-title { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.25; color: var(--cream); margin: 10px 0 10px; }
+  .free-text { font-size: 19px; line-height: 1.6; color: var(--cream); }
+  .free-btn {
+    display: inline-block; margin-top: 20px; padding: 16px 30px; min-height: 48px;
+    background: var(--gold); color: var(--black); text-decoration: none;
+    font-family: 'Jost', sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase;
+  }
+  .free-btn:hover, .free-btn:focus-visible { background: var(--cream); outline: 2px solid var(--gold); outline-offset: 4px; }
+  .free-more { margin-top: 18px; font-size: 18px; }
+  .free-more a { color: var(--cream); text-decoration: none; border-bottom: 1px solid #C9A84C66; }
+  .free-more a:hover, .free-more a:focus-visible { border-bottom-color: var(--gold); }
+
   footer { text-align: center; margin-top: 64px; }
   footer p {
     font-family: 'Jost', sans-serif;
@@ -147,6 +161,14 @@
   </header>
 
   <div class="rule" aria-hidden="true"></div>
+
+  <section class="free" aria-label="Free to begin">
+    <p class="free-label">Free to begin</p>
+    <h2 class="free-title">Start with your Silence Profile</h2>
+    <p class="free-text">Eight quiet questions, about three minutes. You keep your profile card and can download it.</p>
+    <a class="free-btn" href="discover-your-profile.html">Get my free Silence Profile</a>
+    <p class="free-more">Looking for the Names of God? <a href="names-of-god.html">Read all 25 free and get the Hebrew guide</a></p>
+  </section>
 
   <section class="welcome" aria-label="Welcome">
     <p>Come in slowly. Nothing here is rushed.</p>

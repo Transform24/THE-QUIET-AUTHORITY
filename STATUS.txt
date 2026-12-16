@@ -8,3 +8,5 @@ VOICE AND RHYTHM (2026-10-13): Master videos stay silent of voice. Grandmother v
 
 PINS (2026-12-08): 11 names pins scheduled in Metricool to Pinterest, Dec 10 to 20, 8 PM Eastern. The Names of Jesus page now reads u-Binah and has Romans 10:9-10, a How To Pray link and the $9.99 seven card set. Open: Grace to test buy the set once before Dec 10.
 2026-12-11: Names of Jesus pins standardized to $7 single wall art. v2 pin images and content-ops/03_pinterest_pins/names-of-jesus/ handoff pushed. Stripe listings exist for pins 1 to 7; Spirit pins 8 to 11 pending. Yeshua Dec 11 pin pulled to Draft.
+
+2026-12-16: Homepage (index.html) now has a "Free to begin" block above the four doors: gold button to discover-your-profile.html (free Silence Profile) and a link to names-of-god.html (25 free teachings and the Hebrew guide). Pinterest queue left selling the $67 set; 7 Instagram posts scheduled Dec 17 to 23, 10 AM Eastern.
