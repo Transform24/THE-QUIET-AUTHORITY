@@ -18,3 +18,5 @@ Dec 17 2026: removed dead addToSysteme calls and retired Beacons store address r
 Dec 17 2026: moved dead files (_archive, workflows/output/archive-2026, old pin-drafts, Beacons prompt, old progress notes, unused test/image) off main. Full copy kept on branch archive-trash-2026-12.
 
 Dec 17 2026: baseline pulled. printables.html now passes the pin code into Stripe as client_reference_id. 14 draft pins for Jan 1-14 saved in workflows/output/pin-drafts/2027-01-batch-for-approval.md, not scheduled.
+
+Dec 17 2026: 14 test pins scheduled in Metricool, one per day Dec 17 (9:30 PM) then Dec 18-30 at 11:30 AM ET, linking to printables.html with codes p01 to p14 (campaign dec-test). Compare against the 29 queued pins that link straight to Stripe. Check Dec 31 and Jan 7.
