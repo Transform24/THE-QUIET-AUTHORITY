@@ -191,6 +191,23 @@
   <p class="lead">Want to read them first? <a href="names-of-god.html" style="color:var(--cream)">Read all 25 Names free</a>.</p>
   <footer><p>Sanctuary Grace Ministry &middot; <a href="index.html">Home</a> &middot; <a href="privacy.html">Privacy</a></p></footer>
 </div>
+<script>
+/* Carries the pin or post code into Stripe so each sale can be traced to its source. */
+(function(){
+  try{
+    var q=new URLSearchParams(location.search);
+    var raw=q.get('utm_content')||q.get('ref')||'';
+    var code=raw.replace(/[^A-Za-z0-9_-]/g,'').slice(0,60);
+    if(!code) return;
+    var links=document.querySelectorAll('a[href^="https://buy.stripe.com/"]');
+    for(var i=0;i<links.length;i++){
+      var u=new URL(links[i].href);
+      u.searchParams.set('client_reference_id',code);
+      links[i].href=u.toString();
+    }
+  }catch(e){}
+})();
+</script>
 <script src="lang.js" defer></script>
 </body>
 </html>

@@ -16,3 +16,5 @@ PINS (2026-12-08): 11 names pins scheduled in Metricool to Pinterest, Dec 10 to 
 Dec 17 2026: removed dead addToSysteme calls and retired Beacons store address references. Stripe webhook to Systeme.io disabled.
 
 Dec 17 2026: moved dead files (_archive, workflows/output/archive-2026, old pin-drafts, Beacons prompt, old progress notes, unused test/image) off main. Full copy kept on branch archive-trash-2026-12.
+
+Dec 17 2026: baseline pulled. printables.html now passes the pin code into Stripe as client_reference_id. 14 draft pins for Jan 1-14 saved in workflows/output/pin-drafts/2027-01-batch-for-approval.md, not scheduled.
