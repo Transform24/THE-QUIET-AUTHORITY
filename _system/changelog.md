@@ -7,7 +7,7 @@
 - **Profile card download**: opens in new browser tab as viewable image, not silent file download.
 - **7-day practice timers**: countdown timer on every day card, auto-marks complete at 00:00.
 - **UI/UX audit complete**: lazy loading, reduced motion, focus-visible, aria-labels, aria-live, aria-hidden, noreferrer all applied.
-- **sanctuary-grace.com is the primary CTA**: all agent posts, app links point here. Domain migrated from sanctuarygrace.store 2026-06-04.
+- **sanctuary-grace.com is the primary CTA**: all agent posts, app links point here. Domain migrated from the retired Beacons address 2026-06-04.
 - **Agents 01-06 GitHub Actions workflows built**: repurpose-agent.yml, storefront-sync.yml, lead-tracker.yml, weekly-report.yml, daily-checkin.yml in `.github/workflows/`.
 - **Pinterest Day 1 APPROVED**: Guilty Giver wall art. Caption approved by Grace 2026-05-25.
 - **Pinterest Developer App created 2026-05-27**: App ID: 1574878 · Redirect URI: `https://transform24.github.io/THE-QUIET-AUTHORITY/` · Secret: `PINTEREST_ACCESS_TOKEN` in GitHub Secrets.

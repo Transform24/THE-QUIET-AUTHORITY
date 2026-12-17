@@ -69,7 +69,7 @@ IMPORTANT: this umbrella is a working copy for context only. The three GitHub re
 - **Payments:** Stripe, live.
 - **Worker:** `lively-dew-924c` on Cloudflare Workers. Secrets held in Cloudflare (names only): `MAILERLITE_API_KEY`, `RESTORE_ACCESS_SECRET`, `STRIPE_SECRET_KEY`, `STRIPE_TEST_SECRET_KEY`, `TWWP_SEED_SECRET`.
 - **Automation (GitHub Actions in THE-QUIET-AUTHORITY):** pinterest-agent (running daily, refreshes its own access token once the one-time setup is done), substack-agent (PAUSED by Grace 2026-10-03, manual run only, saves a DRAFT only and never publishes), substack-deploy (PAUSED, publishes only what Grace moves into `workflows/output/substack-approved/`, and skips anything already marked PUBLISHED in the log), instagram (paused, Meta restriction), youtube, live-smoke-test, ux-check, remotion-check (compiles both video engines on every change), remotion-psalm91 and remotion-gates (manual video renders, no secrets, no uploads).
-- **Secondary domain:** `sanctuarygrace.store`, Cloudflare zone is pending (nameservers not yet switched at the registrar).
+- **Retired:** the old Beacons store address was closed in October and is not used anywhere.
 
 ---
 

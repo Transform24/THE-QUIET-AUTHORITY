@@ -17,7 +17,7 @@ Every email carries exactly one link for the reader to follow. No exceptions.
 2. Write the whole email so it leads to that step and nowhere else.
 3. Put that one link in the email, once. Do not repeat the same link in a second place.
 4. The link must start with `https://sanctuary-grace.com`. Use the exact page the reader needs (a gate, the Library, a shop page), never a general front door when a specific page exists.
-5. Never link to Beacons, `sanctuarygrace.store`, `transform24.github.io`, a social profile, or a second product in the same email.
+5. Never link to Beacons, `transform24.github.io`, a social profile, or a second product in the same email.
 6. The unsubscribe line and the sender address that MailerLite must add by law do not count as the link. Add nothing else beside them.
 7. Printful, Amazon, Digistore24 and Audible links stay on the website pages. They are not placed in emails. If an email is about wall art, it links to `https://sanctuary-grace.com/wall-art.html` and the page carries the shop link.
 8. Before a sequence is loaded, count the links in each email. If the count is not one, fix the email. Do not load it.

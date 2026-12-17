@@ -4,7 +4,7 @@ Paste this whole block into that session:
 
 ---
 
-Migrate 7 real products off Beacons (sanctuarygrace.store) onto sanctuary-grace.com, using the exact pattern already live for the Names & Attributes ebook and The Woman Who Pours: a Cloudflare Worker (`lively-dew-924c`, repo `Transform24/the-circle-of-silence`, worker.js) with one KV namespace per product, a `/<slug>/seed` + `/<slug>/asset-check` route pair, and a Stripe Payment Link (live mode) for the 3 paid items. The 4 free items skip Stripe and just gate on email capture or direct-download.
+Migrate 7 real products off Beacons (retired Beacons store) onto sanctuary-grace.com, using the exact pattern already live for the Names & Attributes ebook and The Woman Who Pours: a Cloudflare Worker (`lively-dew-924c`, repo `Transform24/the-circle-of-silence`, worker.js) with one KV namespace per product, a `/<slug>/seed` + `/<slug>/asset-check` route pair, and a Stripe Payment Link (live mode) for the 3 paid items. The 4 free items skip Stripe and just gate on email capture or direct-download.
 
 ### Files to pull from Beacons (download these URLs, they are on cdn.beacons.ai which this session must be able to reach directly):
 

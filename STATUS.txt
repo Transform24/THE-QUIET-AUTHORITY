@@ -12,3 +12,5 @@ PINS (2026-12-08): 11 names pins scheduled in Metricool to Pinterest, Dec 10 to 
 2026-12-16: Homepage (index.html) now has a "Free to begin" block above the four doors: gold button to discover-your-profile.html (free Silence Profile) and a link to names-of-god.html (25 free teachings and the Hebrew guide). Pinterest queue left selling the $67 set; 7 Instagram posts scheduled Dec 17 to 23, 10 AM Eastern.
 
 2026-12-16: New one-way page printables.html (all 21 for $67, or any one for $7, Stripe checkout, prices verified in Stripe). names-of-god.html button now goes there. Removed the 9 print-ready Names of Jesus and Spirit wall art files from the public site (still in git history). Open security items: gate unlock flag is browser-side, gate and daily voice mp3s are public, free guide page has no email gate, secret-place-printable-cards.html has no purchase check. Fix needs the Cloudflare Worker.
+
+Dec 17 2026: removed dead addToSysteme calls and retired Beacons store address references. Stripe webhook to Systeme.io disabled.
