@@ -22,3 +22,5 @@ Dec 17 2026: baseline pulled. printables.html now passes the pin code into Strip
 Dec 17 2026: 14 test pins scheduled in Metricool, one per day Dec 17 (9:30 PM) then Dec 18-30 at 11:30 AM ET, linking to printables.html with codes p01 to p14 (campaign dec-test). Compare against the 29 queued pins that link straight to Stripe. Check Dec 31 and Jan 7.
 
 Dec 22 2026: at Grace's request, added a "Choose your Name, $7" block to the top of the front page (index.html), linking to printables.html.
+
+2026-12-22: All 35 Hebrew Names (Father 24, Son 7, Holy Spirit 4) now sell at $7 each and $67 for the set. 14 new print files, 14 Stripe links. $17.99 book rebuilt as 35 names and its buy link now delivers the Drive PDF 1tVUqfgs762LwzBVs26IztyLm3VLhMpH6 (to undo: set that payment link redirect back to names-and-attributes-ebook.html?paid=1&session_id={CHECKOUT_SESSION_ID}). Site pages updated to 35. Pins not scheduled: waiting for Grace's approval.
