@@ -44,16 +44,18 @@ for i,(s,when) in enumerate(zip(order,slots),1):
     fn=f'{i:02d}_{s}.png'
     if s=='set35':
         set_pin(OUT+fn); title='35 Names of God printable wall art, Father, Son and Holy Spirit, all 35 for $67'
+        alt='Black and gold chart of 35 Hebrew Names of the Father, the Son and the Holy Spirit.'
         desc='35 Names of God, Father, Son and Holy Spirit, as printable wall art. All 35 for $67. '+SPEC
     else:
         _,n,m,r,_=by[s]; name_pin(s,OUT+fn)
         kind='Hebrew Name of God' if by[s] in ns['F'] else 'Hebrew Name'
         title=f'{n}, {m}, {kind} printable wall art'
+        alt=f'Black and gold wall art with the Hebrew Name {n}, meaning {m}, and the reference {r}.'
         desc=f'{n}: {m} ({r}, KJV). Printable wall art, $7. '+SPEC
     assert len(title)<=100 and len(desc)<=500 and '\u2014' not in title+desc,(s,len(title))
-    rows.append([i,when.strftime('%a %b %d'),when.strftime('%I:%M %p').lstrip('0')+' ET',fn,title,desc,L+s,'The Secret Place'])
+    rows.append([i,when.strftime('%a %b %d'),when.strftime('%I:%M %p').lstrip('0')+' ET',fn,title,desc,L+s,'Names of God and Meanings',alt])
 with open(OUT+'schedule.csv','w',newline='') as f:
-    w=csv.writer(f); w.writerow(['#','Date','Time','Picture','Title','Description','Link','Board']); w.writerows(rows)
+    w=csv.writer(f); w.writerow(['#','Date','Time','Picture','Title','Description','Link','Board','Alt text']); w.writerows(rows)
 # approval sheets, numbered
 for p in range(2):
     part=rows[p*16:(p+1)*16]
