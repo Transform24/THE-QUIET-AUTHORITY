@@ -39,12 +39,49 @@
   .trust p { font-size: 18px; line-height: 1.55; padding: 14px 0; border-bottom: 1px solid #C9A84C66; }
   .trust strong { font-family: 'Cinzel', serif; font-weight: 400; font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 4px; }
   .trust a { color: var(--cream); }
+  .featured { margin: 8px 0 0; }
+  .featured h2 { font-family: 'Cinzel', serif; font-weight: 400; font-size: 26px; margin: 16px 0 4px; }
+  .wall { background: #181818; background-image: linear-gradient(#1f1f1f, #121212); padding: 28px 18px; border: 1px solid #C9A84C66; }
+  .frame { display: inline-block; background: #0d0d0d; padding: 10px; border: 6px solid var(--gold); box-shadow: 0 10px 24px #00000099; max-width: 78%; }
+  .frame img { display: block; width: 100%; height: auto; }
+  .steps { text-align: left; margin: 14px 0 14px 24px; }
+  .steps li { margin-bottom: 10px; }
+  .lead a, .steps a { color: var(--gold); }
+  .setlead { font-family: 'Cinzel', serif; font-weight: 400; font-size: 24px; margin-bottom: 10px; }
+  .thumb { display: block; width: 100%; height: auto; margin-bottom: 12px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <p class="badge">Sanctuary Grace Ministry</p>
-  <h1>The Names of God Printables</h1>
+  <h1>New Year, New Oil</h1>
+  <p class="lead">Create your secret place for 2027.</p>
+
+  <section id="featured" class="featured" aria-label="Your Name" hidden>
+    <div class="wall"><div class="frame"><img id="feat-img" alt="" width="800"></div></div>
+    <h2 id="feat-name"></h2>
+    <p class="item-ref" id="feat-ref"></p>
+    <a class="btn" id="feat-btn" href="#">Get this Name for my prayer room, $7</a>
+  </section>
+  <div class="rule" aria-hidden="true"></div>
+
+  <p class="lead">January will tell you to fix your body, your plate and your schedule. Go ahead. Just don't stop at the mirror. This year, tend the inside first. Make a place. Open the Word. Meet with Him.</p>
+
+  <h3>My Secret Place</h3>
+  <p class="lead">My first secret place was the bottom of a closet. Today it is the cover over my head in my bedroom. I go to sleep in prayer. I wake up in prayer. I pull the cover over my head and talk to the Father in intimacy, and He has given me so much rhema and revelation to be able to trust Him. This is my journey, even though it may not be yours.</p>
+  <p class="fine">Grace</p>
+  <p class="lead"><em>&ldquo;But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.&rdquo;</em> Matthew 6:6 (KJV)</p>
+
+  <h3>Keep oil in your lamp</h3>
+  <p class="lead"><em>&ldquo;But the wise took oil in their vessels with their lamps.&rdquo;</em> Matthew 25:4 (KJV)</p>
+  <ol class="steps">
+    <li>Make the place. One Name on the wall, or beside the bed.</li>
+    <li>Learn who you're talking to. Read the <a href="names-of-god.html">25 Names free</a>, then go deeper with the <a href="names-and-attributes-ebook.html">Names and Attributes of God book, $17.99</a>.</li>
+    <li>Each morning: one Name, one verse, one honest prayer.</li>
+  </ol>
+  <p class="lead"><em>The art helps you set the time and place. The oil comes from being with Him.</em></p>
+  <div class="rule" aria-hidden="true"></div>
+  <h2 class="setlead">The Names of God Printables</h2>
   <p class="lead">Twenty-one Hebrew Names, each in gold on black, from the King James text. Print them at home or at any print shop. Digital files only, nothing is shipped.</p>
   <div class="rule" aria-hidden="true"></div>
 
@@ -66,61 +103,61 @@
   <h3>Or choose one Name, $7</h3>
   <p class="lead">The Names of the Father</p>
   <ul>
-      <li><a class="item" href="https://buy.stripe.com/fZu5kD5oYfcB5YM6QycQU13">
+      <li data-slug="rapha"><a class="item" href="https://buy.stripe.com/fZu5kD5oYfcB5YM6QycQU13">
         <span class="item-name">Yahweh Rapha</span>
         <span class="item-mean">The Lord Our Healer</span>
         <span class="item-ref">Exodus 15:26 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/5kQfZh5oY7K95YMgr8cQU14">
+      <li data-slug="elyon"><a class="item" href="https://buy.stripe.com/5kQfZh5oY7K95YMgr8cQU14">
         <span class="item-name">El Elyon</span>
         <span class="item-mean">The Most High God</span>
         <span class="item-ref">Genesis 14:18-20 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/6oUeVd8Ba0hHevi0sacQU15">
+      <li data-slug="elohim"><a class="item" href="https://buy.stripe.com/6oUeVd8Ba0hHevi0sacQU15">
         <span class="item-name">Elohim</span>
         <span class="item-mean">God, Creator</span>
         <span class="item-ref">Genesis 1:1 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/28E14n3gQggF0Es0sacQU16">
+      <li data-slug="sabaoth"><a class="item" href="https://buy.stripe.com/28E14n3gQggF0Es0sacQU16">
         <span class="item-name">Yahweh Sabaoth</span>
         <span class="item-mean">The Lord of Hosts</span>
         <span class="item-ref">1 Samuel 1:3 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/dRm28rdVud4tcnagr8cQU17">
+      <li data-slug="attiq"><a class="item" href="https://buy.stripe.com/dRm28rdVud4tcnagr8cQU17">
         <span class="item-name">Attiq Yomin</span>
         <span class="item-mean">The Ancient of Days</span>
         <span class="item-ref">Daniel 7:9 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/28E14n04Ed4t9aYgr8cQU0K">
+      <li data-slug="adonai"><a class="item" href="https://buy.stripe.com/28E14n04Ed4t9aYgr8cQU0K">
         <span class="item-name">Adonai</span>
         <span class="item-mean">Lord and Master</span>
-        <span class="item-ref">Psalm 8:1 &middot; KJV</span>
+        <span class="item-ref">Genesis 15:2 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/cNi8wPcRq4xXevicaScQU0M">
+      <li data-slug="shalom"><a class="item" href="https://buy.stripe.com/cNi8wPcRq4xXevicaScQU0M">
         <span class="item-name">Yahweh Shalom</span>
         <span class="item-mean">The Lord Is Peace</span>
         <span class="item-ref">Judges 6:24 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/4gM7sL6t24xXevi5MucQU0P">
+      <li data-slug="ehyeh"><a class="item" href="https://buy.stripe.com/4gM7sL6t24xXevi5MucQU0P">
         <span class="item-name">Ehyeh</span>
         <span class="item-mean">I AM WHO I AM</span>
         <span class="item-ref">Exodus 3:14 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/00w28rdVu3tT5YM4IqcQU12">
+      <li data-slug="goel"><a class="item" href="https://buy.stripe.com/00w28rdVu3tT5YM4IqcQU12">
         <span class="item-name">Go&#x27;el</span>
         <span class="item-mean">The Redeemer</span>
-        <span class="item-ref">Job 19:25 &middot; KJV</span>
+        <span class="item-ref">Isaiah 47:4 / Ruth 4 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/5kQeVd18I0hHdre7UCcQU0N">
+      <li data-slug="gemulot"><a class="item" href="https://buy.stripe.com/5kQeVd18I0hHdre7UCcQU0N">
         <span class="item-name">El Gemulot</span>
         <span class="item-mean">The God of Recompense</span>
         <span class="item-ref">Jeremiah 51:56 &middot; KJV</span>
@@ -165,7 +202,7 @@
         <span class="item-ref">Matthew 1:1 &middot; KJV</span>
         <span class="item-go">$7 &middot; Buy this one &rarr;</span>
       </a></li>
-      <li><a class="item" href="https://buy.stripe.com/5kQaEX8Ba7K9evi3EmcQU0S">
+      <li data-slug="immanuel"><a class="item" href="https://buy.stripe.com/5kQaEX8Ba7K9evi3EmcQU0S">
         <span class="item-name">Immanu El</span>
         <span class="item-mean">God With Us</span>
         <span class="item-ref">Isaiah 7:14 &middot; KJV</span>
@@ -201,6 +238,31 @@
   <p class="lead">Want to read them first? <a href="names-of-god.html" style="color:var(--cream)">Read all 25 Names free</a>.</p>
   <footer><p>Sanctuary Grace Ministry &middot; <a href="index.html">Home</a> &middot; <a href="privacy.html">Privacy</a></p></footer>
 </div>
+<script>
+/* Pin landing: show the Name a visitor clicked, or a thumbnail on each Name. */
+(function(){
+  try{
+    var raw=new URLSearchParams(location.search).get('utm_content')||'';
+    var slug=raw.replace(/[^A-Za-z0-9_-]/g,'').replace(/^p\d+-/i,'').toLowerCase();
+    var item=slug?document.querySelector('li[data-slug="'+slug+'"] a.item'):null;
+    var src=function(s){return 'assets/printables-preview/'+s+'.jpg';};
+    if(item){
+      var li=item.parentNode, n=item.querySelector('.item-name').textContent;
+      document.getElementById('feat-name').textContent=n;
+      document.getElementById('feat-ref').textContent=item.querySelector('.item-ref').textContent.replace(/\s*\u00b7\s*KJV/,'')+' \u00b7 KJV';
+      var img=document.getElementById('feat-img'); img.src=src(slug); img.alt=n+', printable wall art';
+      document.getElementById('feat-btn').href=item.href;
+      document.getElementById('featured').hidden=false;
+    }else{
+      document.querySelectorAll('li[data-slug]').forEach(function(l){
+        var a=l.querySelector('a.item'), t=document.createElement('img');
+        t.className='thumb'; t.loading='lazy'; t.width=800; t.alt=''; t.src=src(l.getAttribute('data-slug'));
+        a.insertBefore(t,a.firstChild);
+      });
+    }
+  }catch(e){}
+})();
+</script>
 <script>
 /* Carries the pin or post code into Stripe so each sale can be traced to its source. */
 (function(){
