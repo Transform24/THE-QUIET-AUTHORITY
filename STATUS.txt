@@ -36,3 +36,11 @@ Dec 22 2026: at Grace's request, added a "Choose your Name, $7" block to the top
 2026-12-24: Fruit of the Spirit page (fruit-of-the-spirit.html) and 11 chart images published. Pin feed pins-feed.xml releases 14 pins (content-ops/pin-feed/schedule.csv, Jan 4 to Mar 19) daily via .github/workflows/pin-feed.yml. Feed CONNECTED to Pinterest (board The Secret Place) on 2026-12-24. Same day, Grace moved it to the board He Told Us His Name, Hebrew Names of God. Do not also upload the Drive CSVs, or pins will double. The first pin (overview chart) was moved from Jan 4 to Dec 24 because Pinterest will not connect an empty feed.
 
 2026-12-24 (night): Chain check done. Fixes staged on branch claude/chain-fixes-1224, NOT live: (1) Silence Profile art gallery hidden (4 x $9.99 links deliver no file, 0 sales; bundle link inactive). (2) Names of Jesus page no longer points to the retired $9.99 link. (3) Fruit chart page has $7 wall art links. Open: Stripe $67 product still says 21 (folder holds 35); chart images still say Yireh and Ro'i.
+
+2026-12-24 night, buy path QC (published f2a4a87 to main, checked live).
+DONE: discover page art gallery hidden; Jesus page button now goes to printables; fruit page has 4 Name checkouts and links; Stripe $67 product renamed to 35; four $9.99 links deactivated.
+PASS: 35 of 35 $7 links deliver the matching file; $67 folder has 35 files; $17.99 book (1NJ5, newer build) and $29.99 art are shared by link.
+OPEN 1: discover page devotionals ($4.99 x4, $19.98 bundle) and books ($15.99 x2) redirect to the home page with ?ty= and nothing handles it. Buyer gets no file. Only test sales on record.
+OPEN 2: wall-art.html has 17 Printful canvas buttons; the store lists no canvas products and the 2 product pages tried fell back to the shop home.
+OPEN 3: chart and fruit page spell Yireh and Ro'i, prints say Jireh and Rohi (before Jan 11).
+OPEN 4: 8 Metricool drafts Jan to Apr include old "21 Names" wording (drafts do not post).
