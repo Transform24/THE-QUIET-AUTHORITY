@@ -70,3 +70,5 @@ Open with her yes: rename 4 Stripe products (HaDavar, Seh HaElohim, Ruach HaEmet
 2026-12-24 23:30: The I AM set (claude/iam-pins-1224) was rejected by Grace; do not use it. New: ten question pins, jump points on names-of-god.html and a Codex brief on branch claude/jan-question-pins-1225. NOT live, NOT scheduled, awaiting her OK.
 
 2026-12-25: LIVE printables.html has a shorter, wider $7 button and four trust lines for the Name a pin sends (checked with adonai). Adonai Stripe picture swapped to assets/printables-preview/adonai-closeup.jpg. Pin links, prices and downloads unchanged. Not tested: a real phone, a purchase. Next: Yahweh Jireh has no Stripe picture.
+
+2026-12-25: Grace approved. 30 more Names now have a close-up Stripe picture (31 with adonai). Files assets/printables-preview/<slug>-closeup.jpg, Drive name-closeups-stripe-2026-12-25.zip. Checked in checkout: attiq. Ehyeh, Go'el, El Gemulot, Yahweh Shalom keep their old whole-art picture. The 4 bundles have no picture. Not tested: a real phone, a purchase. Replaces the earlier Next line about Jireh.
