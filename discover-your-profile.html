@@ -817,7 +817,7 @@ body{top:0!important;}
   <button class="tab-item" id="tab-silence" onclick="tabNav('silence')" aria-label="Silence session tab">
     <span class="tab-icon" aria-hidden="true">◯</span>Silence
   </button>
-  <button class="tab-item" id="tab-shop" onclick="tabNav('shop')" aria-label="Shop tab">
+  <button class="tab-item" style="display:none" id="tab-shop" onclick="tabNav('shop')" aria-label="Shop tab">
     <span class="tab-icon" aria-hidden="true">✦</span>Shop
   </button>
   <button class="tab-item" id="tab-dash" onclick="showDashboard()" aria-label="Dashboard tab">
@@ -1183,7 +1183,7 @@ onmouseout="this.style.borderColor='#C4A47C73';this.style.color='var(--cream-dim
   </div>
 
   <!-- DEVOTIONAL SHOP -->
-  <div class="devot-section" id="section-shop">
+  <div class="devot-section" id="section-shop" style="display:none"><!-- hidden 2026-12-24: checkout delivers no file, text needs KJV rework -->
     <div class="devot-inner">
       <div id="shopOfferBanner"></div>
       <span class="s-label" style="text-align:center;">The Written Word</span>
@@ -1307,7 +1307,7 @@ onmouseout="this.style.borderColor='#C4A47C73';this.style.color='var(--cream-dim
   </div>
 
   <!-- BOOKS -->
-  <div class="books-section">
+  <div class="books-section" style="display:none"><!-- hidden 2026-12-24: checkout delivers no file -->
     <div class="books-inner">
       <p class="s-label">Going Deeper</p>
       <h2 style="font-family:'Cinzel',serif;font-size:1.5rem;font-weight:400;color:var(--cream);margin:.6rem 0 .5rem">Words That Meet You Where You Are</h2>
@@ -2446,7 +2446,7 @@ function sessionComplete(){
     devCta.innerHTML='<div style="font-size:0.58rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold-dim);margin-bottom:10px;font-family:\'Cinzel\',serif;">Continue Your Journey</div>'
       +'<div style="font-family:\'Cormorant Garamond\',serif;font-size:1.1rem;color:var(--cream);margin-bottom:14px;font-style:italic;">Your devotional, '+devNames[currentProfile]+'</div>'
       +'<button class="btn-session gold" onclick="goShop(\''+devLinks[currentProfile]+'\')" style="font-size:0.65rem;padding:11px 28px;">$4.99 · Begin This Week →</button>';
-    devCta.style.display='block';
+    devCta.style.display='none'; // hidden 2026-12-24 with the devotionals
     const jp=document.getElementById('journalPrompt');
     if(jp)jp.style.display='block';
   },3000);
