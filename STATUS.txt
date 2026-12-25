@@ -56,3 +56,7 @@ Old Secret Place page (CIRCLE-OF-SILENCE repo, about 15 pins) now forwards to sa
 Checked: 130 published pins. Page buy buttons match Stripe prices. Names pin links are active.
 Still open (fix later): devotionals, books, profile art, canvas (all above); fruit chart spells Yireh and Ro'i while prints say Jireh and Rohi; 8 Metricool drafts say 21 Names (drafts, will not post).
 Not tested: a real paid purchase of gates, Woman Who Pours, Secret Place ebook or Wilderness; Amazon affiliate links (this browser cannot open Amazon).
+
+2026-12-24 LATE: Fruit charts, page and pin captions now spell Yahweh Jireh and Yahweh Rohi (commit 5813ca0). 28 Pinterest scheduled pins run Dec 25 to 31, links and wording clean. January has 4 feed pins (Jan 11, 15, 18, 25). GAP: nothing scheduled Jan 1 to 10. Metricool "21 Names" posts are drafts and will not publish.
+Pinterest last 30 days (to Dec 18): 24.73k impressions, 15 outbound clicks. The overview chart pin already published still shows the old spelling.
+
