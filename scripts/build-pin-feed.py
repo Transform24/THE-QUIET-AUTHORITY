@@ -17,8 +17,10 @@ with open("content-ops/pin-feed/schedule.csv", newline="") as f:
         local = urlsplit(image).path.lstrip("/")
         # A repeat pin needs its own address, or Pinterest treats it as already posted.
         slug = os.path.splitext(os.path.basename(local))[0]
-        joiner = "&" if "?" in r["Link"] else "?"
-        link = f'{r["Link"]}{joiner}pin={slug}-{when:%Y%m%d}'
+        # The tracking tag goes before any #section, or the section is lost.
+        base, mark, section = r["Link"].partition("#")
+        joiner = "&" if "?" in base else "?"
+        link = f'{base}{joiner}pin={slug}-{when:%Y%m%d}{mark}{section}'
         items.append((when, f"""  <item>
     <title>{escape(r["Title"])}</title>
     <link>{escape(link)}</link>
