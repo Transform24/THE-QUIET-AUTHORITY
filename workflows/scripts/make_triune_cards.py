@@ -20,7 +20,7 @@ OUT_DIR = "triune-glyphs"
 
 # Same layout/params convention as make_names_of_god_cards.py (batch 2 params).
 entries = [
-    {"hebrew": "יֵשׁוּעַ הַמָּשִׁיחַ", "translit": "YESHUA HAMASHIACH", "meaning": "Jesus the Messiah", "ref": "Matthew 1:1", "file": "01_yeshua_hamashiach.png",
+    {"hebrew": "יֵשׁוּעַ הַמָּשִׁיחַ", "translit": "YESHUA HA-MASHIACH", "meaning": "Jesus the Messiah", "ref": "Matthew 1:1", "file": "01_yeshua_hamashiach.png",
      "heb_max_w": W-160, "heb_start": 170, "heb_min": 60, "translit_size": 24, "meaning_size": 38},
     {"hebrew": "עִמָּנוּ אֵל", "translit": "IMMANU EL", "meaning": "God With Us", "ref": "Isaiah 7:14", "file": "02_immanuel.png",
      "heb_max_w": W-200, "heb_start": 190, "heb_min": 70, "translit_size": 30, "meaning_size": 40},

@@ -22,7 +22,7 @@ LAT_FONT_PATH_I = LAT_FONT_PATH  # Cinzel has no italic
 OUT_DIR = "triune-wallart"
 
 entries = [
-    {"hebrew": "יֵשׁוּעַ הַמָּשִׁיחַ", "translit": "YESHUA HAMASHIACH", "meaning": "Jesus the Messiah", "ref": "Matthew 1:1, KJV", "file": "01_yeshua_hamashiach_wallart.png",
+    {"hebrew": "יֵשׁוּעַ הַמָּשִׁיחַ", "translit": "YESHUA HA-MASHIACH", "meaning": "Jesus the Messiah", "ref": "Matthew 1:1, KJV", "file": "01_yeshua_hamashiach_wallart.png",
      "heb_max_w": W-500, "heb_start": 480, "heb_min": 160, "translit_size": 60},
     {"hebrew": "עִמָּנוּ אֵל", "translit": "IMMANU EL", "meaning": "God With Us", "ref": "Isaiah 7:14, KJV", "file": "02_immanuel_wallart.png",
      "heb_max_w": W-560, "heb_start": 560, "heb_min": 200, "translit_size": 72},

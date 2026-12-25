@@ -4,7 +4,7 @@ from PIL import Image, ImageFont
 ART='/home/claude/the-quiet-authority/assets/triune-names/'
 NOTO='/tmp/gf/fonts/ofl/notoserifhebrew/NotoSerifHebrew[wdth,wght].ttf'
 ENT=[
-('01_yeshua_hamashiach','יֵשׁוּעַ הַמָּשִׁיחַ','YESHUA HAMASHIACH','Jesus the Messiah','Matthew 1:1'),
+('01_yeshua_hamashiach','יֵשׁוּעַ הַמָּשִׁיחַ','YESHUA HA-MASHIACH','Jesus the Messiah','Matthew 1:1'),
 ('02_immanuel','עִמָּנוּ אֵל','IMMANU EL','God With Us','Isaiah 7:14'),
 ('03_seh_haelohim','שֵׂה הָאֱלֹהִים','SEH HA-ELOHIM','The Lamb of God','John 1:29'),
 ('04_hadavar','הַדָּבָר','HA-DAVAR','The Word','John 1:1'),
