@@ -49,6 +49,14 @@
   .lead a, .steps a { color: var(--gold); }
   .setlead { font-family: 'Cinzel', serif; font-weight: 400; font-size: 24px; margin-bottom: 10px; }
   .thumb { display: block; width: 100%; height: auto; margin-bottom: 12px; }
+  #featured { width: min(64vw, 270px); margin: 8px auto 0; }
+  #featured .wall, #featured .frame { width: 100%; box-sizing: border-box; }
+  #featured .wall { padding: 8px; margin: 0; }
+  #featured img { display: block; width: 100%; height: auto; }
+  #featured h2 { margin: 10px 0 2px; }
+  #featured .item-ref { margin: 0 0 10px; }
+  #feat-btn { display: block; width: 100%; box-sizing: border-box; padding: 18px 8px; margin: 0; text-align: center; font-size: 15px; }
+  #featured .trust { font-size: 13px; line-height: 1.2; border: 0; padding: 0; text-align: center; margin: 8px auto 0; }
 </style>
 </head>
 <body>
@@ -61,7 +69,8 @@
     <div class="wall"><div class="frame"><img id="feat-img" alt="" width="800"></div></div>
     <h2 id="feat-name"></h2>
     <p class="item-ref" id="feat-ref"></p>
-    <a class="btn" id="feat-btn" href="#">Get this Name for my prayer room, $7</a>
+    <a class="btn" id="feat-btn" href="#">Get this Name, $7</a>
+    <p class="trust">Digital download. No frame included.<br>Prints at 8x10, 11x14 or 16x20.<br>Secure payment through Stripe.<br>From Grace, Sanctuary Grace Ministry</p>
   </section>
   <div class="rule" aria-hidden="true"></div>
 
