@@ -62,3 +62,7 @@ Pinterest last 30 days (to Dec 18): 24.73k impressions, 15 outbound clicks. The 
 
 
 2026-12-24 22:50: Grace: no repeat content, bring fresh with curiosity. Repeat name pins removed from the January feed. Ten NEW pins (7 I AM statements, 3 Holy Spirit, KJV) built for Jan 1-10 in assets/pins/jan-2027/, NOT scheduled, awaiting her OK. Joy stays Jan 11. Fixed: Yeshua Ha-Mashiach spelling on get page download, preview and pages (the Stripe buyer's Drive file was already correct). Names hub now says 35. Feed links with tracking tags no longer break.
+
+2026-12-24 23:15: Pin to sale QC. Branch claude/iam-pins-1224 (NOT live, waits for Grace's yes): ten new pins (question only, TAP, KJV) in assets/pins/jan-2027/, answer page i-am.html, ten feed rows Jan 1-10, feed script keeps #sections, spelling fixed on two pages. Merging to main publishes the page AND schedules the pins.
+Checked live: book page button, Stripe $17.99 checkout, redirect to Drive 1NJ5 (anyone with link). Book has 35 names and the seven I AM sayings.
+Open with her yes: rename 4 Stripe products (HaDavar, Seh HaElohim, Ruach HaEmet, Yeshua HaMashiach) to the hyphen spelling.
