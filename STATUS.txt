@@ -46,3 +46,13 @@ OPEN 3: chart and fruit page spell Yireh and Ro'i, prints say Jireh and Rohi (be
 OPEN 4: 8 Metricool drafts Jan to Apr include old "21 Names" wording (drafts do not post).
 2026-12-24 late: Grace asked to hide or fix. Hidden live (52a02b0): devotionals and bundle, the two $15.99 books, shop tab, session devotional button; wall-art.html now forwards to printables. Stripe links left active. This closes OPEN 1 and OPEN 2 for site visitors.
 Rework before resale: devotionals need KJV text and verse fixes (W3 Day 15, W4 Day 29); burnout book is not KJV and prints sanctuarygrace.store; no finished Cocoon book found.
+
+QC PASS 2, 2026-12-24 LATE NIGHT
+Switched OFF in Stripe (delivered nothing or wrong): devotional weeks 1 to 4, devotional bundle, second week 2 link, The Quiet Authority book, Cocoon book, two old $9 Secret Place links. Four $9.99 art links were switched off earlier tonight.
+Hidden on discover page: offer codes and bundles that do not exist.
+Home page: workbook wording now says it is included.
+Pins fixed (4): Go'el pin pointed to a switched off checkout, now the working $7 link. One Secret Place pin and two quiz pins opened an empty page, now point to the live pages.
+Old Secret Place page (CIRCLE-OF-SILENCE repo, about 15 pins) now forwards to sanctuary-grace.com/the-secret-place.html.
+Checked: 130 published pins. Page buy buttons match Stripe prices. Names pin links are active.
+Still open (fix later): devotionals, books, profile art, canvas (all above); fruit chart spells Yireh and Ro'i while prints say Jireh and Rohi; 8 Metricool drafts say 21 Names (drafts, will not post).
+Not tested: a real paid purchase of gates, Woman Who Pours, Secret Place ebook or Wilderness; Amazon affiliate links (this browser cannot open Amazon).
