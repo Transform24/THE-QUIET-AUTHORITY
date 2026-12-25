@@ -44,3 +44,5 @@ OPEN 1: discover page devotionals ($4.99 x4, $19.98 bundle) and books ($15.99 x2
 OPEN 2: wall-art.html has 17 Printful canvas buttons; the store lists no canvas products and the 2 product pages tried fell back to the shop home.
 OPEN 3: chart and fruit page spell Yireh and Ro'i, prints say Jireh and Rohi (before Jan 11).
 OPEN 4: 8 Metricool drafts Jan to Apr include old "21 Names" wording (drafts do not post).
+2026-12-24 late: Grace asked to hide or fix. Hidden live (52a02b0): devotionals and bundle, the two $15.99 books, shop tab, session devotional button; wall-art.html now forwards to printables. Stripe links left active. This closes OPEN 1 and OPEN 2 for site visitors.
+Rework before resale: devotionals need KJV text and verse fixes (W3 Day 15, W4 Day 29); burnout book is not KJV and prints sanctuarygrace.store; no finished Cocoon book found.
