@@ -82,6 +82,9 @@
   .name-card .nc-buy{display:block; margin-top:auto; padding:13px 10px; border:1px solid var(--gold); color:var(--gold); text-align:center; text-decoration:none; font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.14em; text-transform:uppercase;}
   .name-card .nc-buy:hover{background:var(--gold); color:var(--bg);}
   .name-card p{margin-bottom:16px;}
+  .name-card{scroll-margin-top:16px;}
+  .name-card.landed{border-color:var(--gold); box-shadow:0 0 0 1px var(--gold);}
+  .name-card .nc-book{display:block; margin-top:12px; text-align:center; font-size:13px; color:var(--cream); font-family:'Jost',sans-serif;}
   .closing{background:linear-gradient(180deg, #C9A84C0A, transparent); border-top:1px solid var(--rule); padding:56px 0; margin-top:40px; text-align:center;}
   .closing p{font-size:15px; line-height:1.85; color:var(--cream); opacity:0.9; max-width:560px; margin:0 auto 26px;}
   .cta-row{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
@@ -138,7 +141,7 @@
 
   <h3 class="group">The Father, 24 Names</h3>
   <div class="names-grid">
-    <div class="name-card">
+    <div class="name-card" id="elohim">
       <img src="assets/names-of-god/06_elohim.png" alt="Elohim, God, Creator, Genesis 1:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֱלֹהִים</div>
@@ -148,7 +151,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/6oUeVd8Ba0hHevi0sacQU15">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-shaddai">
       <img src="assets/names-of-god/09_el_shaddai.png" alt="El Shaddai, God Almighty, Genesis 17:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל שַׁדַּי</div>
@@ -158,7 +161,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/14A00j3gQe8x2MAcaScQU1g">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-elyon">
       <img src="assets/names-of-god/15_el_elyon.png" alt="El Elyon, The Most High God, Genesis 14:18-20" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל עֶלְיוֹן</div>
@@ -168,7 +171,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQfZh5oY7K95YMgr8cQU14">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-olam">
       <img src="assets/names-of-god/01_el_olam.png" alt="El Olam, The Everlasting God, Genesis 21:33" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל עוֹלָם</div>
@@ -178,7 +181,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQ3cveZyc0pgDq6QycQU1d">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-roi">
       <img src="assets/names-of-god/02_el_roi.png" alt="El Roi, The God Who Sees Me, Genesis 16:13" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל רֳאִי</div>
@@ -188,7 +191,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/00w14n5oY7K93QEcaScQU1e">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="adonai">
       <img src="assets/names-of-god/07_adonai.png" alt="Adonai, Lord, Master, Genesis 15:2" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֲדֹנָי</div>
@@ -198,7 +201,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/28E14n04Ed4t9aYgr8cQU0K">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="ehyeh">
       <img src="assets/names-of-god/04_ehyeh.png" alt="Ehyeh, I AM, Exodus 3:14" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֶהְיֶה</div>
@@ -208,7 +211,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/4gM7sL6t24xXevi5MucQU0P">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="abba">
       <img src="assets/names-of-god/08_abba.png" alt="Abba, Father, Romans 8:15" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אַבָּא</div>
@@ -218,7 +221,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/3cI3cv9Fe7K9cnacaScQU1f">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="attiq-yomin">
       <img src="assets/names-of-god/22_attiq_yomin.png" alt="Attiq Yomin, The Ancient of Days, Daniel 7:9" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">עַתִּיק יוֹמִין</div>
@@ -228,7 +231,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/dRm28rdVud4tcnagr8cQU17">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-gibbor">
       <img src="assets/names-of-god/20_el_gibbor.png" alt="El Gibbor, The Mighty God, Isaiah 9:6" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל גִּבּוֹר</div>
@@ -238,7 +241,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/7sYfZhcRq8Od3QE8YGcQU1n">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-deot">
       <img src="assets/names-of-god/21_el_deot.png" alt="El Deot, God of Knowledge, 1 Samuel 2:3" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל דֵּעוֹת</div>
@@ -248,7 +251,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQ3cvg3C3tT5YMfn4cQU1o">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-qanna">
       <img src="assets/names-of-god/19_el_qanna.png" alt="El Qanna, The Jealous God, Exodus 34:14" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל קַנָּא</div>
@@ -258,7 +261,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/cNi9ATeZy0hHbj66QycQU1m">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="goel">
       <img src="assets/names-of-god/05_goel.png" alt="Go&#x27;el, The Redeemer, Isaiah 47:4 / Ruth 4" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">גֹּאֵל</div>
@@ -268,7 +271,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/00w28rdVu3tT5YM4IqcQU12">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-gemulot">
       <img src="assets/names-of-god/25_el_gemulot.png" alt="El Gemulot, The God of Recompense, Jeremiah 51:56" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל גְּמֻלוֹת</div>
@@ -278,7 +281,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQeVd18I0hHdre7UCcQU0N">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="el-mcholelecha">
       <img src="assets/names-of-god/24_el_chuwl.png" alt="El M&#x27;cholelecha, The God Who Gave You Birth, Deuteronomy 32:18" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">אֵל מְחֹלְלֶךָ</div>
@@ -288,7 +291,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQfZh8Ba4xXfzm5MucQU1q">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-jireh">
       <img src="assets/names-of-god/14_yahweh_jireh.png" alt="Yahweh Jireh, The Lord Will Provide, Genesis 22:14" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה יִרְאֶה</div>
@@ -298,7 +301,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/4gM4gz5oY6G5drefn4cQU1j">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-rapha">
       <img src="assets/names-of-god/11_yahweh_rapha.png" alt="Yahweh Rapha, The Lord Our Healer, Exodus 15:26" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה רֹפְאֶךָ</div>
@@ -308,7 +311,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/fZu5kD5oYfcB5YM6QycQU13">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-nissi">
       <img src="assets/names-of-god/10_yahweh_nissi.png" alt="Yahweh Nissi, The Lord Our Banner, Exodus 17:15" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה נִסִּי</div>
@@ -318,7 +321,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/3cIfZh04E2pP72Q7UCcQU1h">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-mkaddishkem">
       <img src="assets/names-of-god/23_yahweh_mkaddesh.png" alt="Yahweh M&#x27;Kaddishkem, The Lord Who Sanctifies You, Exodus 31:13" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה מְקַדִּשְׁכֶם</div>
@@ -328,7 +331,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQdR92cM5C1af27UCcQU1p">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-shalom">
       <img src="assets/names-of-god/12_yahweh_shalom.png" alt="Yahweh Shalom, The Lord Is Peace, Judges 6:24" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה שָׁלוֹם</div>
@@ -338,7 +341,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/cNi8wPcRq4xXevicaScQU0M">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-sabaoth">
       <img src="assets/names-of-god/16_yahweh_sabaoth.png" alt="Yahweh Sabaoth, The Lord of Hosts, 1 Samuel 1:3" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה צְבָאוֹת</div>
@@ -348,7 +351,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/28E14n3gQggF0Es0sacQU16">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-rohi">
       <img src="assets/names-of-god/13_yahweh_rohi.png" alt="Yahweh Rohi, The Lord My Shepherd, Psalm 23:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה רֹעִי</div>
@@ -358,7 +361,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/aFa5kDeZy8Odfzmb6OcQU1i">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-tsidkenu">
       <img src="assets/names-of-god/18_yahweh_tsidkenu.png" alt="Yahweh Tsidkenu, The Lord Our Righteousness, Jeremiah 23:6" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה צִדְקֵנוּ</div>
@@ -368,7 +371,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/6oUcN55oYe8x9aY3EmcQU1l">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="yahweh-shammah">
       <img src="assets/names-of-god/17_yahweh_shammah.png" alt="Yahweh Shammah, The Lord Is There, Ezekiel 48:35" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יְהוָה שָׁמָּה</div>
@@ -381,7 +384,7 @@
   </div>
   <h3 class="group">The Son, 7 Names</h3>
   <div class="names-grid">
-    <div class="name-card">
+    <div class="name-card" id="yeshua-ha-mashiach">
       <img src="assets/triune-names/01_yeshua_hamashiach.png" alt="Yeshua Ha-Mashiach, Jesus the Messiah, Matthew 1:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">יֵשׁוּעַ הַמָּשִׁיחַ</div>
@@ -391,7 +394,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/28EaEXbNmfcB5YM2AicQU0R">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="immanu-el">
       <img src="assets/names-of-god/03_immanuel.png" alt="Immanu El, God With Us, Isaiah 7:14" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">עִמָּנוּ אֵל</div>
@@ -401,7 +404,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQaEX8Ba7K9evi3EmcQU0S">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="seh-ha-elohim">
       <img src="assets/triune-names/03_seh_haelohim.png" alt="Seh Ha-Elohim, The Lamb of God, John 1:29" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">שֵׂה הָאֱלֹהִים</div>
@@ -411,7 +414,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/fZucN5bNm8Od0Esa2KcQU0T">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="ha-davar">
       <img src="assets/triune-names/04_hadavar.png" alt="Ha-Davar, The Word, John 1:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">הַדָּבָר</div>
@@ -421,7 +424,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/bJefZh9Fed4t0Es1wecQU0U">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="kochav-nogah-hashachar">
       <img src="assets/triune-names/05_kochav_nogah.png" alt="Kochav Nogah Hashachar, The Bright and Morning Star, Revelation 22:16" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">כּוֹכַב נֹגַהּ הַשַּׁחַר</div>
@@ -431,7 +434,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQ4gz5oYaWl2MAej0cQU0V">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="chavatzelet-hasharon">
       <img src="assets/triune-names/10_rose_of_sharon.png" alt="Chavatzelet Hasharon, The Rose of Sharon, Song of Solomon 2:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">חֲבַצֶּלֶת הַשָּׁרוֹן</div>
@@ -441,7 +444,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/cNicN57x65C1dre8YGcQU0W">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="shoshannat-ha-amakim">
       <img src="assets/triune-names/11_lily_of_the_valleys.png" alt="Shoshannat Ha-Amakim, The Lily of the Valleys, Song of Solomon 2:1" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">שׁוֹשַׁנַּת הָעֲמָקִים</div>
@@ -454,7 +457,7 @@
   </div>
   <h3 class="group">The Holy Spirit, 4 Names</h3>
   <div class="names-grid">
-    <div class="name-card">
+    <div class="name-card" id="ruach-hakodesh">
       <img src="assets/triune-names/06_ruach_hakodesh.png" alt="Ruach HaKodesh, The Holy Spirit, Genesis 1:2" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">רוּחַ הַקֹּדֶשׁ</div>
@@ -464,7 +467,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/dRm8wP8BaaWl0EscaScQU0Y">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="ruach-ha-emet">
       <img src="assets/triune-names/07_ruach_haemet.png" alt="Ruach Ha-Emet, The Spirit of Truth, John 14:17" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">רוּחַ הָאֱמֶת</div>
@@ -474,7 +477,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/5kQ7sLg3C6G54UIdeWcQU0Z">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="ruach-chokmah-u-binah">
       <img src="assets/triune-names/08_ruach_chokmah.png" alt="Ruach Chokmah u-Binah, The Spirit of Wisdom and Understanding, Isaiah 11:2" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">רוּחַ חָכְמָה וּבִינָה</div>
@@ -484,7 +487,7 @@
         <a class="nc-buy" href="https://buy.stripe.com/8x24gzeZy7K9af24IqcQU10">$7 &middot; Buy this print</a>
       </div>
     </div>
-    <div class="name-card">
+    <div class="name-card" id="ruach-mishpat-banim">
       <img src="assets/triune-names/09_ruach_adoption.png" alt="Ruach Mishpat Banim, The Spirit of Adoption, Romans 8:15" loading="lazy">
       <div class="nc-body">
         <div class="nc-heb">רוּחַ מִשְׁפַּט בָּנִים</div>
@@ -562,6 +565,28 @@ function unlockNamesGuide() {
       status.innerHTML = 'Already unlocked. <a href="hebrew-names-of-god-reference-guide.html">Open the guide &rarr;</a>';
     }
   } catch(e) {}
+})();
+</script>
+
+<script>
+/* A link such as names-of-god.html#el-roi lands on that Name and offers the book. */
+(function(){
+  function land(){
+    var id = location.hash.slice(1);
+    var card = id && document.getElementById(id);
+    if (!card || !card.classList.contains('name-card')) return;
+    card.classList.add('landed');
+    if (!card.querySelector('.nc-book')) {
+      var a = document.createElement('a');
+      a.className = 'nc-book';
+      a.href = 'names-and-attributes-ebook.html';
+      a.textContent = 'Go deeper: the book of all 35 Names, $17.99';
+      card.querySelector('.nc-body').appendChild(a);
+    }
+    card.scrollIntoView();
+  }
+  window.addEventListener('load', land);
+  window.addEventListener('hashchange', land);
 })();
 </script>
 
