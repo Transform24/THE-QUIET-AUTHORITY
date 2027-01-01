@@ -87,7 +87,13 @@
   .name-card .nc-note{margin-top:8px; text-align:center; font-size:12px; color:var(--muted); font-family:'Jost',sans-serif;}
   .name-card{scroll-margin-top:16px;}
   .name-card.landed{border-color:var(--gold); box-shadow:0 0 0 1px var(--gold);}
-  .name-card .nc-book{display:block; margin-top:12px; text-align:center; font-size:13px; color:var(--cream); font-family:'Jost',sans-serif;}
+  .name-card .nc-book{display:block; margin-top:28px; padding-top:16px; border-top:1px solid var(--rule); text-align:center; font-size:13px; color:var(--muted); font-family:'Jost',sans-serif;}
+  .name-card .nc-all{order:3; display:block; margin-top:14px; text-align:center; font-size:12px; color:var(--muted); font-family:'Jost',sans-serif;}
+  /* Landing on one Name (names-of-god.html#el-roi): that Name alone, at the top. */
+  body.solo .hero, body.solo #guide-gate, body.solo .section-head, body.solo .group, body.solo .closing{display:none;}
+  body.solo .name-card:not(.landed), body.solo .names-grid:not(:has(.landed)){display:none;}
+  body.solo .names-grid{grid-template-columns:minmax(0,440px); justify-content:center;}
+  body.solo .section{padding-top:28px;}
   .closing{background:linear-gradient(180deg, #C9A84C0A, transparent); border-top:1px solid var(--rule); padding:56px 0; margin-top:40px; text-align:center;}
   .closing p{font-size:15px; line-height:1.85; color:var(--cream); opacity:0.9; max-width:560px; margin:0 auto 26px;}
   .cta-row{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
@@ -120,7 +126,7 @@
   </p>
 </section>
 
-<div class="wrap">
+<div class="wrap" id="guide-gate">
   <div class="gate-panel">
     <div class="label" style="margin-bottom:12px;">Free Download</div>
     <h2>The Hebrew Behind the Names</h2>
@@ -578,21 +584,33 @@ function unlockNamesGuide() {
 </script>
 
 <script>
-/* A link such as names-of-god.html#el-roi lands on that Name and offers the book. */
+/* A link such as names-of-god.html#el-roi lands on that Name alone, at the top, with its one $7 button.
+   The book ($17.99) and the way back to all 35 Names sit lower on the card. */
 (function(){
   function land(){
     var id = location.hash.slice(1);
     var card = id && document.getElementById(id);
-    if (!card || !card.classList.contains('name-card')) return;
+    var old = document.querySelector('.name-card.landed');
+    if (old) old.classList.remove('landed');
+    if (!card || !card.classList.contains('name-card')) { document.body.classList.remove('solo'); return; }
     card.classList.add('landed');
+    document.body.classList.add('solo');
+    var body = card.querySelector('.nc-body');
     if (!card.querySelector('.nc-book')) {
       var a = document.createElement('a');
       a.className = 'nc-book';
       a.href = 'names-and-attributes-ebook.html';
       a.textContent = 'Go deeper: the book of all 35 Names, $17.99';
-      card.querySelector('.nc-body').appendChild(a);
+      body.appendChild(a);
     }
-    card.scrollIntoView();
+    if (!card.querySelector('.nc-all')) {
+      var b = document.createElement('a');
+      b.className = 'nc-all';
+      b.href = 'names-of-god.html';
+      b.textContent = 'See all 35 Names';
+      body.appendChild(b);
+    }
+    window.scrollTo(0, 0);
   }
   window.addEventListener('load', land);
   window.addEventListener('hashchange', land);
