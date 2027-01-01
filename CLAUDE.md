@@ -4,6 +4,8 @@ Read the master blueprint before doing anything else. It holds the permanent man
 
 @README.md
 
+Read the START HERE and Board tabs of sheet 11vtPVR5mIhU9ogp5y7kv8Zii6LYaa0OPADu4nTWavhM before any work and update the Board before you finish.
+
 ---
 
 # THE QUIET AUTHORITY: AGENT SOP
